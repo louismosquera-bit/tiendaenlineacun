@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title-muslos">
+  <title id="title-muslos">Muslos y Contramuslos Frescos</title>
+  <defs>
+    <linearGradient id="bg-legs" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEFCE8" />
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.5" />
+    </linearGradient>
+    <linearGradient id="drum" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="55%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" rx="16" fill="url(#bg-legs)" />
+  <ellipse cx="160" cy="172" rx="108" ry="18" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="2" />
+  <!-- Muslo 1 -->
+  <g transform="rotate(-12 135 120)">
+    <path d="M84 110 C84 82, 128 74, 152 94 C166 106, 168 124, 152 134 C132 146, 86 138, 84 110 Z" fill="url(#drum)" stroke="#78350F" stroke-width="2.5" />
+    <path d="M158 112 L196 116" stroke="#78350F" stroke-width="6" stroke-linecap="round" />
+    <circle cx="200" cy="112" r="5.5" fill="#FFFBEB" stroke="#78350F" stroke-width="2" />
+    <circle cx="198" cy="121" r="5.5" fill="#FFFBEB" stroke="#78350F" stroke-width="2" />
+    <path d="M102 98 C114 92, 128 94, 138 100" fill="none" stroke="#FEF3C7" stroke-width="3.5" stroke-linecap="round" />
+  </g>
+  <!-- Contramuslo 2 -->
+  <g transform="rotate(14 195 135)">
+    <path d="M138 130 C140 104, 184 98, 212 114 C228 124, 228 148, 206 156 C180 166, 136 154, 138 130 Z" fill="url(#drum)" stroke="#78350F" stroke-width="2.5" />
+    <path d="M220 134 L250 136" stroke="#78350F" stroke-width="5.5" stroke-linecap="round" />
+    <circle cx="254" cy="133" r="5" fill="#FFFBEB" stroke="#78350F" stroke-width="2" />
+    <circle cx="253" cy="141" r="5" fill="#FFFBEB" stroke="#78350F" stroke-width="2" />
+    <path d="M158 120 C172 114, 188 116, 198 122" fill="none" stroke="#FEF3C7" stroke-width="3.5" stroke-linecap="round" />
+  </g>
+  <!-- Hojas verdes -->
+  <path d="M72 154 C58 146, 58 130, 74 128 C80 138, 80 148, 72 154 Z" fill="#15803D" />
+  <rect x="20" y="18" width="144" height="26" rx="13" fill="#B45309" />
+  <text x="92" y="35" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">MUSLO Y CONTRAMUSLO</text>
+</svg>

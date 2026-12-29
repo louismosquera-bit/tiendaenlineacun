@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title-pechuga">
+  <title id="title-pechuga">Pechuga y Filetes Frescos</title>
+  <defs>
+    <linearGradient id="bg-breast" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF7ED" />
+      <stop offset="100%" stop-color="#FED7AA" stop-opacity="0.5" />
+    </linearGradient>
+    <linearGradient id="fillet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF1F2" />
+      <stop offset="65%" stop-color="#FECDD3" />
+      <stop offset="100%" stop-color="#FDA4AF" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" rx="16" fill="url(#bg-breast)" />
+  <!-- Bandeja artesanal -->
+  <rect x="52" y="64" width="216" height="114" rx="22" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="2.5" />
+  <rect x="62" y="74" width="196" height="94" rx="16" fill="#FAF7F2" stroke="#E7E5E4" stroke-width="1.5" />
+  <!-- Filete izquierdo -->
+  <path d="M78 120 C76 92, 108 78, 138 86 C154 90, 156 116, 146 138 C136 156, 100 158, 86 144 C78 136, 78 128, 78 120 Z" fill="url(#fillet)" stroke="#9F1239" stroke-width="2.2" />
+  <path d="M96 102 C108 98, 122 102, 132 110" fill="none" stroke="#FFF1F2" stroke-width="3" stroke-linecap="round" />
+  <!-- Filete derecho -->
+  <path d="M164 114 C168 88, 200 78, 228 88 C246 96, 246 128, 226 146 C206 160, 174 154, 166 136 C162 128, 162 120, 164 114 Z" fill="url(#fillet)" stroke="#9F1239" stroke-width="2.2" />
+  <path d="M184 102 C198 98, 212 102, 220 112" fill="none" stroke="#FFF1F2" stroke-width="3" stroke-linecap="round" />
+  <!-- Ramita aromática -->
+  <path d="M144 152 Q160 132 174 148" fill="none" stroke="#15803D" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="152" cy="144" r="4" fill="#16A34A" />
+  <circle cx="164" cy="142" r="4" fill="#16A34A" />
+  <rect x="20" y="18" width="90" height="26" rx="13" fill="#B45309" />
+  <text x="65" y="35" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">PECHUGA</text>
+</svg>

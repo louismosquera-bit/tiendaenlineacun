@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" role="img" aria-labelledby="title-pollo-entero">
+  <title id="title-pollo-entero">Pollo Entero Fresco</title>
+  <defs>
+    <linearGradient id="bg-whole" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB" />
+      <stop offset="100%" stop-color="#FDE68A" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="body-whole" x1="20%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#FEF3C7" />
+      <stop offset="55%" stop-color="#FCD34D" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="220" rx="16" fill="url(#bg-whole)" />
+  <ellipse cx="160" cy="176" rx="108" ry="18" fill="#E7E5E4" opacity="0.7" />
+  <ellipse cx="160" cy="170" rx="102" ry="16" fill="#FFFFFF" stroke="#D6D3D1" stroke-width="2" />
+  <!-- Hojas de frescura -->
+  <path d="M68 156 C52 146, 48 128, 66 122 C76 132, 78 146, 68 156 Z" fill="#16A34A" opacity="0.85" />
+  <path d="M250 156 C266 144, 270 128, 254 120 C244 132, 242 146, 250 156 Z" fill="#15803D" opacity="0.85" />
+  <!-- Cuerpo principal pollo entero -->
+  <path d="M90 126 C84 86, 122 52, 174 56 C214 60, 238 88, 232 124 C226 154, 196 164, 158 164 C118 164, 94 152, 90 126 Z" fill="url(#body-whole)" stroke="#78350F" stroke-width="3" stroke-linejoin="round" />
+  <!-- Brillo superior -->
+  <path d="M122 76 C144 64, 176 64, 196 76" fill="none" stroke="#FFFBEB" stroke-width="5" stroke-linecap="round" opacity="0.8" />
+  <!-- Ala lateral -->
+  <path d="M132 104 C154 92, 186 102, 188 126 C188 142, 160 148, 138 136 C126 128, 122 112, 132 104 Z" fill="#FDE68A" stroke="#78350F" stroke-width="2.5" />
+  <!-- Muslo y hueso -->
+  <path d="M188 128 C206 116, 230 124, 232 144 C232 158, 210 162, 192 154" fill="#F59E0B" stroke="#78350F" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M230 146 L250 152" stroke="#78350F" stroke-width="5" stroke-linecap="round" />
+  <circle cx="252" cy="150" r="5" fill="#FFFBEB" stroke="#78350F" stroke-width="2" />
+  <circle cx="250" cy="156" r="5" fill="#FFFBEB" stroke="#78350F" stroke-width="2" />
+  <!-- Etiqueta artesanal -->
+  <rect x="20" y="18" width="96" height="26" rx="13" fill="#B45309" />
+  <text x="68" y="35" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">POLLO ENTERO</text>
+</svg>
