@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Bases de datos locales y archivos temporales
+*.db
+*.sqlite
+*.sqlite3
+
+# Variables de entorno reales (nunca versionar secretos)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+pnpm-debug.log*
+
+# Cloud / Firebase / Logs
+.firebase/
+.firebaserc
+*.log
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Material interno y documentación local (no versionar en GitHub)
+sustentacion_local/
+docs/
