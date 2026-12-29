@@ -1,0 +1,67 @@
+# Pipeline CI/CD declarativo en Google Cloud Build para el Backend FastAPI (Cloud Run)
+# Requisitos previos en GCP:
+#   1. Habilitar APIs: run.googleapis.com, cloudbuild.googleapis.com, artifactregistry.googleapis.com, secretmanager.googleapis.com
+#   2. Crear repositorio Docker en Artifact Registry en la región us-central1:
+#      gcloud artifacts repositories create avicola-los-andes --repository-format=docker --location=us-central1
+#   3. Crear secretos en Secret Manager (DATABASE_URL y ADMIN_API_KEY) y otorgar rol
+#      roles/secretmanager.secretAccessor a la cuenta de servicio de Cloud Run / Cloud Build.
+#   4. NUNCA incluir valores reales de DATABASE_URL o ADMIN_API_KEY en este archivo.
+
+substitutions:
+  _REGION: "us-central1"
+  _AR_REPO: "avicola-los-andes"
+  _SERVICE_NAME: "avicola-los-andes-api"
+  _CORS_ORIGINS: "https://tu-proyecto-gcp-aqui.web.app,https://tu-proyecto-gcp-aqui.firebaseapp.com"
+  _SECRET_DATABASE_URL: "avicola-database-url"
+  _SECRET_ADMIN_API_KEY: "avicola-admin-api-key"
+
+steps:
+  # Paso 1: Construir la imagen Docker del backend usando backend/Dockerfile
+  - name: "gcr.io/cloud-builders/docker"
+    id: "build-backend-image"
+    args:
+      - "build"
+      - "-f"
+      - "backend/Dockerfile"
+      - "-t"
+      - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_AR_REPO}/${_SERVICE_NAME}:$BUILD_ID"
+      - "-t"
+      - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_AR_REPO}/${_SERVICE_NAME}:latest"
+      - "backend"
+
+  # Paso 2: Publicar la imagen en Artifact Registry (capa gratuita hasta 0.5 GB)
+  - name: "gcr.io/cloud-builders/docker"
+    id: "push-backend-image"
+    args:
+      - "push"
+      - "--all-tags"
+      - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_AR_REPO}/${_SERVICE_NAME}"
+
+  # Paso 3: Desplegar en Cloud Run dentro de los parámetros GCP Free Tier
+  # Nota: --allow-unauthenticated expone la API pública del catálogo y creación de pedidos;
+  # las rutas administrativas exigen obligatoriamente la cabecera X-Admin-Key validada en FastAPI.
+  - name: "gcr.io/google.com/cloudsdktool/cloud-sdk"
+    id: "deploy-cloud-run"
+    entrypoint: "gcloud"
+    args:
+      - "run"
+      - "deploy"
+      - "${_SERVICE_NAME}"
+      - "--image=${_REGION}-docker.pkg.dev/$PROJECT_ID/${_AR_REPO}/${_SERVICE_NAME}:$BUILD_ID"
+      - "--region=${_REGION}"
+      - "--platform=managed"
+      - "--allow-unauthenticated"
+      - "--min-instances=0"
+      - "--max-instances=2"
+      - "--memory=512Mi"
+      - "--cpu=1"
+      - "--port=8080"
+      - "--set-env-vars=ENVIRONMENT=production,CORS_ORIGINS=${_CORS_ORIGINS}"
+      - "--set-secrets=DATABASE_URL=${_SECRET_DATABASE_URL}:latest,ADMIN_API_KEY=${_SECRET_ADMIN_API_KEY}:latest"
+
+images:
+  - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_AR_REPO}/${_SERVICE_NAME}:$BUILD_ID"
+  - "${_REGION}-docker.pkg.dev/$PROJECT_ID/${_AR_REPO}/${_SERVICE_NAME}:latest"
+
+options:
+  logging: CLOUD_LOGGING_ONLY

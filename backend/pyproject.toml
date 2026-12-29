@@ -1,0 +1,23 @@
+[project]
+name = "avicola-los-andes-backend"
+version = "1.0.0"
+description = "API RESTful en FastAPI para Avícola Los Andes (CUN Ingeniería Web)"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["app", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+ignore_missing_imports = true
