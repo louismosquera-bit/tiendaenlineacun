@@ -1,0 +1,19 @@
+# Propietarios por área — Avícola Los Andes (CUN Ficha 56612)
+# Equipo 50% / 50%: Louis Alberto Mosquera Audor (@louismosquera-bit) y Jorge Fernando Hios (@jorgehios-netizen)
+
+# Louis Alberto Mosquera Audor — Arquitectura, BD, Backend FastAPI, Pruebas y Cloud Run
+/database/                            @louismosquera-bit
+/backend/                             @louismosquera-bit
+/cloudbuild.yaml                      @louismosquera-bit
+/.env.example                         @louismosquera-bit
+
+# Jorge Fernando Hios — Frontend React/Tailwind, UX/UI, Firebase Hosting y Documentación del Repo
+/frontend/                            @jorgehios-netizen
+/firebase.json                        @jorgehios-netizen
+/.firebaserc.example                  @jorgehios-netizen
+/README.md                            @jorgehios-netizen
+/PROJECT_CONTEXT.md                   @jorgehios-netizen
+
+# Archivos compartidos de configuración del repositorio
+/.gitignore                           @louismosquera-bit @jorgehios-netizen
+/.github/CODEOWNERS                   @louismosquera-bit @jorgehios-netizen
