@@ -248,7 +248,7 @@ export function OrderRequestModal({
                 </dd>
               </div>
               <div>
-                <dt className="text-xs font-medium text-muted-foreground">Fecha y hora (Bogotá)</dt>
+                <dt className="text-xs font-medium text-muted-foreground">Fecha y hora (Colombia)</dt>
                 <dd className="mt-1 font-medium text-ink-secondary tabular-nums">
                   {formatDateBogota(createdOrder.created_at)}
                 </dd>
@@ -355,7 +355,7 @@ export function OrderRequestModal({
 
               <div className="space-y-1.5 sm:col-span-2">
                 <label htmlFor="order-delivery-address" className="block text-sm font-semibold text-foreground">
-                  Dirección de entrega en Bogotá <span className="text-destructive">*</span>
+                  Dirección de entrega en Neiva / Huila <span className="text-destructive">*</span>
                 </label>
                 <input
                   id="order-delivery-address"
@@ -363,7 +363,7 @@ export function OrderRequestModal({
                   required
                   value={deliveryAddress}
                   onChange={(e) => setDeliveryAddress(e.target.value)}
-                  placeholder="Ej. Calle 85 # 14-32 Apto 302"
+                  placeholder="Ej. Calle 10 # 5-25 Apto 302, Neiva"
                   aria-invalid={Boolean(fieldErrors.delivery_address)}
                   className="min-h-[44px] w-full rounded-lg border border-border-strong bg-background px-3.5 py-2 text-sm text-foreground placeholder:text-placeholder"
                 />

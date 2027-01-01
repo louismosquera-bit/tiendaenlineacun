@@ -128,7 +128,7 @@ export function Layout({ children }: LayoutProps) {
                 <p className="font-display text-sm font-bold text-foreground">Avícola Los Andes</p>
               </div>
               <p className="text-sm text-muted-foreground">
-                Cortes frescos bajo cadena de frío en Bogotá · Precios en COP
+                Cortes frescos bajo cadena de frío en el Huila · Precios en COP
               </p>
             </div>
 

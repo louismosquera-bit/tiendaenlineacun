@@ -86,7 +86,7 @@ export function CatalogPage() {
       <section className="grid grid-cols-1 items-center gap-8 border-b border-border pb-10 lg:grid-cols-12 lg:gap-12 lg:pb-12">
         <div className="space-y-5 animate-fade-up lg:col-span-7">
           <p className="font-mono text-xs font-semibold uppercase tracking-[0.14em] text-primary">
-            Bogotá · Frescura diaria
+            Huila · Frescura diaria
           </p>
 
           <h1 className="font-display text-4xl font-extrabold leading-[1.06] tracking-[-0.03em] text-foreground sm:text-5xl lg:text-[3.5rem]">
@@ -310,7 +310,7 @@ export function CatalogPage() {
         <div>
           <h3 className="font-display text-base font-bold text-foreground">Cadena de frío continua</h3>
           <p className="mt-1 text-sm text-muted-foreground">
-            Cada corte se prepara y conserva refrigerado el mismo día de despacho en Bogotá.
+            Cada corte se prepara y conserva refrigerado el mismo día de despacho en el Huila.
           </p>
         </div>
         <div>

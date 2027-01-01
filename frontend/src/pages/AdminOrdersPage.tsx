@@ -748,7 +748,7 @@ function OrdersContent() {
               required
               value={createAddress}
               onChange={(e) => setCreateAddress(e.target.value)}
-              placeholder="Calle 116 # 19-25, Bogotá"
+              placeholder="Calle 10 # 5-25, Neiva, Huila"
               className="min-h-[44px] w-full rounded-lg border border-border-strong bg-background px-3.5 py-2 text-sm text-foreground placeholder:text-placeholder"
             />
           </div>
