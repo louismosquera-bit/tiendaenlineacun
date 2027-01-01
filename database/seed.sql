@@ -80,22 +80,22 @@ INSERT INTO pedidos (
 ) VALUES
     (
         1, 'PED-2026-0001', 4, 'María Fernanda Gómez', '3104567890',
-        'maria.gomez@ejemplo.co', 'Cra 15 # 82-40 Apto 401, Bogotá',
+        'maria.gomez@ejemplo.co', 'Cra 5 # 12-40 Apto 401, Neiva, Huila',
         2, 14500, 29000, 'pendiente', 'Entregar en horario de la mañana'
     ),
     (
         2, 'PED-2026-0002', 1, 'Carlos Andrés Martínez', '3157891234',
-        'carlos.martinez@ejemplo.co', 'Calle 116 # 19-25 Casa 3, Bogotá',
+        'carlos.martinez@ejemplo.co', 'Calle 21 # 8-25 Casa 3, Neiva, Huila',
         1, 22900, 22900, 'confirmado', 'Timbrar en portería norte'
     ),
     (
         3, 'PED-2026-0003', 7, 'Laura Sofía Rodríguez', '3203345566',
-        '', 'Av. Boyacá # 68-15 Torre 2 Apto 804, Bogotá',
+        '', 'Av. La Toma # 14-15 Torre 2 Apto 304, Neiva, Huila',
         3, 15600, 46800, 'en_preparacion', 'Empacar en bolsas separadas de 1 kg'
     ),
     (
         4, 'PED-2026-0004', 5, 'Jorge Iván Castellanos', '3019987766',
-        'jorge.castellanos@ejemplo.co', 'Carrera 7 # 45-18 Oficina 202, Bogotá',
+        'jorge.castellanos@ejemplo.co', 'Carrera 7 # 10-18 Oficina 202, Neiva, Huila',
         2, 14200, 28400, 'entregado', 'Pedido entregado sin novedad'
     )
 ON CONFLICT (id) DO NOTHING;
